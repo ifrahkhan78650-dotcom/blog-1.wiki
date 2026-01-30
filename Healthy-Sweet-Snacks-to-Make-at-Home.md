@@ -81,5 +81,5 @@ Coconut milk
 Easy Healthy Sweet Snacks to Make at Home![alt](url)
 
 
-for  more:
+
 [for more](https://budgetsmeal.blogspot.com/2026/01/healthy-sweet-snacks-to-make-at-home.html)
